@@ -1,2 +1,5 @@
+1.0.1 2026-12-06
+  - Keep canonical DOI source (doi:10.17605/OSF.IO/QDZGH) in dataset_description.json SourceDatasets (keeping HuggingFace mirror URL in ReferencesAndLinks and README) so nemar license-check resolves to compatible_attribution.
+
 1.0.0 2026-12-06
   - Initial clean BIDS MEG+EEG release of Kymata-SOTO Russian cohort (15 participants, 45 recordings, 8.08 h) with CC-BY-4.0 license fix, FIFF PII anonymization, sub-R1/R5/R6 repairs, BIDS calibration placement, and derivatives/neuralreport/.
