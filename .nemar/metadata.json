@@ -1,0 +1,105 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Chen Tianyi Yang": {},
+    "Oliver Parish": {},
+    "Anastasia Klimovich-Gray": {},
+    "Cai Wingfield": {},
+    "William D. Marslen-Wilson": {},
+    "Chao Zhang": {},
+    "Alexandra Woolgar": {
+      "orcid": "0000-0002-8453-7424"
+    },
+    "Andrew Thwaites": {
+      "orcid": "0000-0002-6237-7140"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/OSF.IO/QDZGH",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-026-06579-8",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001254",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001254",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "ERC Advanced Grant (Neurolex)"
+    },
+    {
+      "funder_name": "UKRI MRC",
+      "award_number": "SUAG/093/G116768"
+    },
+    {
+      "funder_name": "European Research Council",
+      "award_title": "Neurolex (Advanced Grant)"
+    },
+    {
+      "funder_name": "National Natural Science Foundation of China",
+      "award_number": "NSFC 62476151"
+    }
+  ],
+  "title": "Kymata-SOTO: Russian Native Conversation MEG and EEG Subset",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "meg"
+  ],
+  "resource_type_specific": "MEG Dataset",
+  "sizes": [
+    "42.40 GB (44 files)"
+  ],
+  "formats": [
+    ".dat",
+    ".fif",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".txt",
+    ".wav"
+  ],
+  "description": "Concurrent 306-channel MEG and 70-channel EEG recordings from 15 native Russian-speaking adults listening to spontaneous conversational Russian podcast speech (a BBC Russian 'BiBi Seva' excerpt). This is the Russian subset of the Kymata-SOTO dataset, curated in BIDS format. It includes emptyroom baselines, Elekta calibration and crosstalk files, and stimulus audio with word and phoneme alignments.",
+  "methods_description": "Recordings used an Elekta Neuromag Vectorview 306-channel MEG system with a 70-channel Ag-AgCl EEG cap, plus EOG, ECG and trigger channels, sampled at 1000 Hz. Each participant completed two speech listening runs plus an emptyroom baseline. Participants gave written informed consent. Data were anonymized with MNE.",
+  "keywords": [
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "natural speech processing"
+    },
+    {
+      "term": "Russian language"
+    },
+    {
+      "term": "conversation"
+    },
+    {
+      "term": "auditory language comprehension"
+    }
+  ],
+  "source_hash": "df4079b7732d870c7fd9c55116cdc57ac228ece7dc838d015a546d721992b30d"
+}
