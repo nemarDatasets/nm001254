@@ -1,0 +1,2 @@
+Original Russian subset of Kymata-SOTO archived at OSF https://osf.io/qdzgh/ (DOI: 10.17605/OSF.IO/QDZGH) and HuggingFace https://huggingface.co/datasets/neukym/kymata-soto.
+See Scientific Data paper doi:10.1038/s41597-026-06579-8. Large upstream visual PNG archive (frames.zip) and validation logs were excluded.

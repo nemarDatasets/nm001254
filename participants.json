@@ -1,0 +1,11 @@
+{
+  "participant_id": {
+    "Description": "Unique participant identifier (sub-R1..sub-R15)"
+  },
+  "language_cohort": {
+    "Description": "Native spoken language group for podcast stimuli",
+    "Levels": {
+      "ru": "Native Russian speakers (7 male, 8 female, aged 18-30 at cohort level)"
+    }
+  }
+}

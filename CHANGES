@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial clean BIDS MEG+EEG release of Kymata-SOTO Russian cohort (15 participants, 45 recordings, 8.08 h) with CC-BY-4.0 license fix, FIFF PII anonymization, sub-R1/R5/R6 repairs, BIDS calibration placement, and derivatives/neuralreport/.

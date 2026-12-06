@@ -1,0 +1,39 @@
+{
+  "Name": "Kymata-SOTO: Russian Native Conversation MEG and EEG Subset",
+  "Version": "1.0.0",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Chen Tianyi Yang",
+    "Oliver Parish",
+    "Anastasia Klimovich-Gray",
+    "Cai Wingfield",
+    "William D. Marslen-Wilson",
+    "Chao Zhang",
+    "Alexandra Woolgar",
+    "Andrew Thwaites"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17605/OSF.IO/QDZGH",
+      "URL": "https://osf.io/qdzgh/"
+    },
+    {
+      "URL": "https://huggingface.co/datasets/neukym/kymata-soto"
+    }
+  ],
+  "EthicsApprovals": [
+    "Written, informed consent was collected for all participants, and they were paid for their participation. The studies were approved by the Cambridge Psychology Research Ethics Committee (CPREC; approvals PRE.2010.46 and PRE.2018.101 respectively)."
+  ],
+  "ReferencesAndLinks": [
+    "https://osf.io/qdzgh/",
+    "https://huggingface.co/datasets/neukym/kymata-soto",
+    "https://doi.org/10.1038/s41597-026-06579-8"
+  ],
+  "Funding": [
+    "UKRI MRC (SUAG/093/G116768)",
+    "ERC Advanced Grant (Neurolex)",
+    "National Natural Science Foundation of China (NSFC 62476151)"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "TaskName": "ru",
+  "Manufacturer": "Elekta Neuromag",
+  "PowerLineFrequency": 50.0,
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": {
+    "SpatialCompensation": {
+      "GradientOrder": 0
+    }
+  },
+  "RecordingDuration": 955.999,
+  "RecordingType": "continuous",
+  "DewarPosition": "n/a",
+  "DigitizedLandmarks": true,
+  "DigitizedHeadPoints": true,
+  "MEGChannelCount": 306,
+  "MEGREFChannelCount": 0,
+  "ContinuousHeadLocalization": true,
+  "HeadCoilFrequency": [
+    293.0,
+    307.0,
+    314.0,
+    321.0,
+    328.0
+  ],
+  "EEGChannelCount": 70,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 13,
+  "TriggerChannelCount": 3,
+  "AssociatedEmptyRoom": "sub-R7/meg/sub-R7_task-emptyroom_run-0_meg.fif",
+  "TaskDescription": "Passive listening to continuous spontaneous Russian conversational podcast audio (~7.5 min per run; two runs) while viewing low-level dynamic random-dot stimulus."
+}
