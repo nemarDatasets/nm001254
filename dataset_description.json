@@ -17,7 +17,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.17605/OSF.IO/QDZGH",
-      "URL": "https://osf.io/qdzgh/"
+      "URL": "https://osf.io/qdzgh/",
+      "Version": "1"
     }
   ],
   "EthicsApprovals": [
