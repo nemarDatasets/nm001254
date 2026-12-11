@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Kymata-SOTO: Russian Native Conversation MEG and EEG Subset",
-  "description": "Concurrent 306-channel MEG and 70-channel EEG recordings from 15 native Russian-speaking adults listening to spontaneous conversational podcast speech (a BBC Russian 'BiBi Seva' excerpt). The data are the Russian-cohort subset of Kymata-SOTO and include empty-room baselines, word and phoneme alignments, and visual stimulus logs. The dataset supports research on natural speech processing.",
-  "methods_description": "Recordings used an Elekta Neuromag Vectorview MEG system with a 70-channel Ag-AgCl EEG cap plus EOG, ECG and trigger channels, sampled at 1000 Hz. Each participant completed two speech-listening runs, and an empty-room recording was acquired for each participant. Elekta calibration and crosstalk files are included. Data were anonymized with MNE, and stimulus alignments were produced with MFA.",
+  "description": "Concurrent 306-channel MEG and 70-channel EEG recordings from 15 native Russian-speaking adults listening to spontaneous conversational podcast speech (a BBC Russian excerpt). It is the Russian-cohort subset of Kymata-SOTO, curated into BIDS with emptyroom baselines, Elekta calibration and crosstalk files, word and phoneme alignments, and visual stimulus logs. The data support research on natural speech processing.",
+  "methods_description": "Participants completed two speech listening runs each, recorded with an Elekta Neuromag Vectorview MEG system and a 70-channel EEG cap, plus EOG and ECG, sampled at 1000 Hz. An emptyroom baseline was recorded for each participant. Data were anonymized with MNE and written to BIDS. In total there are 30 speech runs, about 8.08 hours of data.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -74,7 +74,7 @@
     },
     {
       "funder_name": "ERC",
-      "award_title": "Neurolex"
+      "award_title": "Neurolex (Advanced Grant)"
     },
     {
       "funder_name": "National Natural Science Foundation of China",
@@ -99,5 +99,5 @@
     ".txt",
     ".wav"
   ],
-  "source_hash": "2dcbfa36113baa5737f4dfb18dc9ce8e0b422787406b8893ce8b5c4bdda27853"
+  "source_hash": "90c41db75867abfba5973e301ee9d62beef3af28b32c9f9c2c84de803ab42083"
 }
