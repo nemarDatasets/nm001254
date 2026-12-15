@@ -1,3 +1,6 @@
+1.0.2 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.1 2026-12-11
   - Keep canonical DOI source (doi:10.17605/OSF.IO/QDZGH) in dataset_description.json SourceDatasets (keeping HuggingFace mirror URL in ReferencesAndLinks and README) so nemar license-check resolves to compatible_attribution.
 

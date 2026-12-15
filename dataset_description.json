@@ -1,6 +1,6 @@
 {
   "Name": "Kymata-SOTO: Russian Native Conversation MEG and EEG Subset",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
