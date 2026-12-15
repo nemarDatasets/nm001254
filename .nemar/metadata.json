@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Kymata-SOTO: Russian Native Conversation MEG and EEG Subset",
-  "description": "Concurrent 306-channel MEG and 70-channel EEG recordings from 15 native Russian-speaking adults listening to spontaneous conversational podcast speech (a BBC Russian 'BiBi Seva' excerpt). This is the Russian cohort subset of the Kymata-SOTO language dataset, curated into BIDS format with anonymization and metadata corrections. It supports research on natural speech processing, and includes empty-room recordings, word and phoneme alignments, and visual stimulus logs.",
-  "methods_description": "Recordings used an Elekta Neuromag Vectorview 306-channel MEG system with a 70-channel Ag-AgCl EEG cap, plus EOG, ECG and trigger channels, sampled at 1000 Hz. Each participant completed two speech listening runs plus an empty-room baseline recording. Stimuli were Russian podcast audio with MFA word/phoneme alignments. Elekta calibration and crosstalk files are included, and FIFF files were anonymized with MNE.",
+  "description": "A BIDS-formatted concurrent MEG (306 channels) and EEG (70 channels) dataset from 15 native Russian-speaking adults listening to spontaneous conversational Russian podcast speech. It is the Russian-cohort subset of Kymata-SOTO and includes empty-room recordings, stimulus audio, word and phoneme alignments, and visual stimulus logs. The data total about 8 hours across 45 recordings.",
+  "methods_description": "Concurrent recordings were made with a 306-channel Elekta Neuromag Vectorview MEG system and a 70-channel Ag-AgCl EEG cap, plus EOG, ECG and trigger channels, sampled at 1000 Hz. Each participant completed two speech-listening runs plus an empty-room baseline recording. Elekta calibration and crosstalk files are included. Recordings were anonymized with MNE.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -73,8 +73,8 @@
       "award_number": "SUAG/093/G116768"
     },
     {
-      "funder_name": "ERC",
-      "award_title": "Neurolex"
+      "funder_name": "European Research Council",
+      "award_title": "ERC Advanced Grant (Neurolex)"
     },
     {
       "funder_name": "National Natural Science Foundation of China",
