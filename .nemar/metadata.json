@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Kymata-SOTO: Russian Native Conversation MEG and EEG Subset",
-  "description": "A BIDS-formatted concurrent MEG (306 channels) and EEG (70 channels) dataset from 15 native Russian-speaking adults listening to spontaneous conversational Russian podcast speech. It is the Russian-cohort subset of Kymata-SOTO and includes empty-room recordings, stimulus audio, word and phoneme alignments, and visual stimulus logs. The data total about 8 hours across 45 recordings.",
-  "methods_description": "Concurrent recordings were made with a 306-channel Elekta Neuromag Vectorview MEG system and a 70-channel Ag-AgCl EEG cap, plus EOG, ECG and trigger channels, sampled at 1000 Hz. Each participant completed two speech-listening runs plus an empty-room baseline recording. Elekta calibration and crosstalk files are included. Recordings were anonymized with MNE.",
+  "description": "Concurrent 306-channel MEG and 70-channel EEG recordings from 15 native Russian-speaking adults listening to spontaneous conversational podcast speech (a BBC Russian 'BiBi Seva' excerpt). This BIDS-curated subset of the Russian cohort of Kymata-SOTO includes empty-room recordings, word and phoneme alignments, and visual stimulus logs. It supports research on natural speech processing in the brain.",
+  "methods_description": "Data were recorded with an Elekta Neuromag Vectorview 306-channel MEG system and a 70-channel Ag-AgCl EEG cap, plus EOG, ECG and trigger channels, sampled at 1000 Hz. Each participant completed two speech listening runs, and an empty-room baseline was recorded for each. Calibration and crosstalk files are provided. Identifying information was removed from the FIF files with MNE anonymize.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,6 +40,11 @@
     },
     {
       "term": "conversation"
+    },
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     }
   ],
   "related_identifiers": [
@@ -97,7 +102,8 @@
     ".md",
     ".tsv",
     ".txt",
-    ".wav"
+    ".wav",
+    ".yml"
   ],
-  "source_hash": "e713632a0aad082d97612ddd054089835e74cf867ebe1f20fe3ccaa8d6e4e1e8"
+  "source_hash": "9eddacd365f0793f94edbfc2c040bd095d99866ed6977cf33e0446ae85b50345"
 }
